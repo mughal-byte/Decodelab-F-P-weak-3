@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecodeLab | Interactive Lab</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Background Blobs -->
+  <div class="bg-mesh"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-brain"></i></div>
+        <span>Decode<em>Lab</em></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"     class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#lab"      class="nav-link">Live Lab</a></li>
+        <li><a href="#stats"    class="nav-link">Stats</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button id="theme-toggle" class="icon-btn" title="Toggle Theme (D)">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="#lab" class="cta-btn">Open Lab <i class="fas fa-arrow-right"></i></a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="home">
+    <div class="hero-badge">
+      <span class="live-dot"></span> System Online — v2.1.0
+    </div>
+    <h1 class="hero-title">
+      Engineering the<br/>
+      <span class="gradient-text">Client-Side</span><br/>
+      Nervous System
+    </h1>
+    <p class="hero-desc">
+      A professional interactive lab for real-time DOM control,<br/>
+      signal management, and reactive UI experiments.
+    </p>
+    <div class="hero-actions">
+      <a href="#lab"      class="btn-primary"><i class="fas fa-flask"></i> Open Lab</a>
+      <a href="#features" class="btn-outline"><i class="fas fa-chevron-down"></i> See Features</a>
+    </div>
+    <div class="hero-pills">
+      <div class="pill"><span>50+</span> Interactions</div>
+      <div class="pill-sep"></div>
+      <div class="pill"><span>100%</span> Client-Side</div>
+      <div class="pill-sep"></div>
+      <div class="pill"><span>0ms</span> Server Delay</div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FEATURE CARDS ═══════════ -->
+  <section class="section" id="features">
+    <p class="sec-tag">What We Offer</p>
+    <h2 class="sec-title">Core Features</h2>
+    <p class="sec-desc">Everything you need to build and test reactive interfaces in real time.</p>
+
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="feat-icon c-blue"><i class="fas fa-bolt"></i></div>
+        <h3>Real-Time Signals</h3>
+        <p>Send and receive signals instantly with live feedback. No page reload needed.</p>
+        <a href="#lab" class="feat-link">Try it <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon c-green"><i class="fas fa-moon"></i></div>
+        <h3>Dark / Light Mode</h3>
+        <p>Switch themes instantly. Full CSS variable system keeps everything consistent.</p>
+        <a href="#" class="feat-link">Press D <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon c-purple"><i class="fas fa-keyboard"></i></div>
+        <h3>Keyboard Shortcuts</h3>
+        <p>Power-user shortcuts built in. Control everything without touching your mouse.</p>
+        <a href="#lab" class="feat-link">View Keys <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon c-orange"><i class="fas fa-chart-line"></i></div>
+        <h3>Live Analytics</h3>
+        <p>Track activations, messages, uptime and signal strength all in real time.</p>
+        <a href="#stats" class="feat-link">See Stats <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon c-pink"><i class="fas fa-random"></i></div>
+        <h3>Random Bursts</h3>
+        <p>Generate random neural signals with one click. Perfect for stress testing UI.</p>
+        <a href="#lab" class="feat-link">Burst Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon c-cyan"><i class="fas fa-terminal"></i></div>
+        <h3>Output Stream</h3>
+        <p>Every action logs to a live terminal-style stream with full history support.</p>
+        <a href="#lab" class="feat-link">View Log <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ LIVE LAB ═══════════ -->
+  <section class="section lab-bg" id="lab">
+    <p class="sec-tag">Interactive</p>
+    <h2 class="sec-title">Live Lab</h2>
+    <p class="sec-desc">Control the neural node in real time. Try every button below.</p>
+
+    <div class="lab-grid">
+
+      <!-- Panel 1: Controls -->
+      <div class="lab-panel">
+        <div class="panel-head"><span class="p-num">01</span><h3>Input Controls</h3></div>
+
+        <div class="btn-grid">
+          <button id="btn-update"      class="cb cb-default"><i class="fas fa-sync-alt"></i> Sync</button>
+          <button id="btn-increment"   class="cb cb-green"><i class="fas fa-arrow-up"></i> Increment</button>
+          <button id="btn-decrement"   class="cb cb-pink"><i class="fas fa-arrow-down"></i> Decrement</button>
+          <button id="btn-toggle-card" class="cb cb-default"><i class="fas fa-eye"></i> Toggle Node</button>
+          <button id="btn-random"      class="cb cb-cyan wide-btn"><i class="fas fa-random"></i> Random Signal Burst</button>
+        </div>
+
+        <div class="msg-wrap">
+          <label class="field-label">Neural Message</label>
+          <div class="msg-row">
+            <input type="text" id="input-text" placeholder="Type your message here..." />
+            <button id="btn-apply-text" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+
+        <div class="shortcuts">
+          <span><kbd>D</kbd> Theme</span>
+          <span><kbd>↑</kbd> Inc</span>
+          <span><kbd>↓</kbd> Dec</span>
+          <span><kbd>R</kbd> Random</span>
+          <span><kbd>Enter</kbd> Send</span>
+        </div>
+      </div>
+
+      <!-- Panel 2: Output -->
+      <div class="lab-panel">
+        <div class="panel-head"><span class="p-num">02</span><h3>Output Stream</h3></div>
+
+        <div class="sig-box">
+          <div class="sig-number">
+            <span id="signal-count">0</span>
+            <span class="sig-hz">Hz</span>
+          </div>
+          <div class="sig-track"><div id="signal-bar" class="sig-fill"></div></div>
+          <p class="sig-lbl">Signal Strength</p>
+        </div>
+
+        <div class="terminal">
+          <div class="t-header">
+            <span class="t-dot" style="background:#ff5f57"></span>
+            <span class="t-dot" style="background:#febc2e"></span>
+            <span class="t-dot" style="background:#28c840"></span>
+            <span class="t-name"><i class="fas fa-terminal"></i> output.log</span>
+          </div>
+          <div id="output-message" class="t-line">
+            <span class="t-pre">SYS &gt;</span> System ready. Awaiting input...
+          </div>
+          <div id="log-history" class="t-history"></div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Neural Node -->
+      <div class="lab-panel">
+        <div class="panel-head"><span class="p-num">03</span><h3>Neural Node</h3></div>
+
+        <div id="demo-card" class="n-node">
+          <div class="n-glow"></div>
+          <div class="n-top">
+            <div class="n-icon"><i class="fas fa-brain"></i></div>
+            <div class="n-text">
+              <span class="n-badge">● ACTIVE</span>
+              <p id="card-text">This node is alive and responsive to your commands.</p>
+            </div>
+          </div>
+          <div class="n-stats">
+            <div class="n-stat"><span id="stat-activations">0</span><small>Activations</small></div>
+            <div class="n-stat"><span id="stat-uptime">0s</span><small>Uptime</small></div>
+            <div class="n-stat"><span id="stat-messages">0</span><small>Messages</small></div>
+          </div>
+          <button id="card-action" class="activate-btn">
+            <i class="fas fa-bolt"></i> Activate Node
+          </button>
+        </div>
+
+        <div id="node-hidden" class="n-offline" style="display:none;">
+          <i class="fas fa-power-off"></i>
+          <p>Node is Offline</p>
+          <button id="btn-restore">Restore Node</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ STATS CARDS ═══════════ -->
+  <section class="section" id="stats">
+    <p class="sec-tag">At a Glance</p>
+    <h2 class="sec-title">Live Session Stats</h2>
+    <p class="sec-desc">Numbers update in real time as you use the lab above.</p>
+
+    <div class="stats-grid">
+      <div class="st-card st-blue">
+        <div class="st-icon"><i class="fas fa-signal"></i></div>
+        <div class="st-val" id="gs-signal">0</div>
+        <div class="st-lbl">Current Signal</div>
+        <div class="st-track"><div id="gs-signal-bar" class="st-fill st-fill-blue"></div></div>
+      </div>
+      <div class="st-card st-green">
+        <div class="st-icon"><i class="fas fa-bolt"></i></div>
+        <div class="st-val" id="gs-activations">0</div>
+        <div class="st-lbl">Total Activations</div>
+      </div>
+      <div class="st-card st-purple">
+        <div class="st-icon"><i class="fas fa-comment-dots"></i></div>
+        <div class="st-val" id="gs-messages">0</div>
+        <div class="st-lbl">Messages Sent</div>
+      </div>
+      <div class="st-card st-orange">
+        <div class="st-icon"><i class="fas fa-clock"></i></div>
+        <div class="st-val" id="gs-uptime">0s</div>
+        <div class="st-lbl">Session Uptime</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section class="section contact-bg" id="contact">
+    <p class="sec-tag">Get in Touch</p>
+    <h2 class="sec-title">Contact Us</h2>
+    <p class="sec-desc">Have questions or feedback? We'd love to hear from you.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="ci-row">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div><strong>Email</strong><p>hello@neurolink.dev</p></div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><strong>Location</strong><p>Lahore, Pakistan</p></div>
+        </div>
+        <div class="ci-row">
+          <div class="ci-icon"><i class="fas fa-code-branch"></i></div>
+          <div><strong>GitHub</strong><p>github.com/decodelabs</p></div>
+        </div>
+        <div class="ci-socials">
+          <a href="#" class="soc"><i class="fab fa-github"></i></a>
+          <a href="#" class="soc"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="soc"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="soc"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <form class="cf" id="contact-form">
+        <input  type="text"  placeholder="Your Name"     required />
+        <input  type="email" placeholder="Your Email"    required />
+        <textarea            placeholder="Your Message..." rows="4" required></textarea>
+        <button type="submit" class="btn-primary">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p id="form-msg" class="form-msg" style="display:none;"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+
+      <div class="ft-brand">
+        <div class="ft-logo"><i class="fas fa-brain"></i> <span>Neuro<em>Link</em></span></div>
+        <p>Engineering reactive client-side interfaces.<br/>Built with passion by DecodeLabs.</p>
+        <div class="ft-socials">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="ft-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#lab">Live Lab</a></li>
+          <li><a href="#stats">Stats</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">API Reference</a></li>
+          <li><a href="#">Changelog</a></li>
+          <li><a href="#">Open Source</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col ft-nl">
+        <h4>Newsletter</h4>
+        <p>Get updates on new features and releases.</p>
+        <div class="nl-row">
+          <input type="email" placeholder="your@email.com" />
+          <button><i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="ft-tags">
+          <span><i class="fas fa-shield-alt"></i> No Spam</span>
+          <span><i class="fas fa-lock"></i> Secure</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 <strong>NeuroLink</strong> · Made by <strong>Mughal</strong> · DecodeLabs</p>
+      <div class="fb-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
